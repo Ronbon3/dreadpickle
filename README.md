@@ -29,7 +29,10 @@ Reference art by **@yeagaraegar**.
 |---|---|
 | Head, hair, eyes | Netherworld Noble (`1029503`), grafted onto the Punkchild skeleton |
 | Outfit + sword | Custom model, fitted to her rig |
+| Belt + buckle | Studded belt with an ornate brooch buckle, at the waist |
+| Choker | Beaded choker with orb pendant, sitting on the head/body seam |
 | Boots, gauntlets, corset | Her own vanilla Punkchild pieces, kept |
+| Lips | Recoloured black |
 
 Base form only. The Darkchild ult form is untouched and stays vanilla.
 
@@ -39,11 +42,21 @@ Base form only. The Darkchild ult form is untouched and stays vanilla.
   (`T_1029001_10290_Eyes_D`, used by her other skins) and teeth
   (`T_Common_Tooth_*`, used by every character) — are deliberately left alone.
 - The outfit is skinned to **pelvis/spine only, with no leg bones**, so the skirt
-  moves with her hips instead of swinging with each step.
-- Deformation was verified against the shipping asset before release: under walk
-  and crouch poses **0 edges stretch beyond 3x**, matching vanilla's own numbers.
+  moves with her hips instead of swinging with each step. The belt and buckle use
+  the same bone set, and the choker is bound to the neck bones only — not the jaw,
+  so it does not move when she speaks.
+- Three material slots carry doubled-width atlases so the added pieces get their
+  own texture space without costing the vanilla art a single pixel: `Equip_01`
+  (gauntlets + belt | buckle), `Equip_02` (corset + skirt | choker) and `Equip_03`
+  (outfit | vanilla boots).
 
 ## Compatibility
 
 Conflicts with any other mod that replaces Magik skin `1029300`. Safe alongside
 mods for other characters or her other skins.
+
+## Known issue
+
+The rear of the outfit is an open shell backed by an inset duplicate layer. Under
+a deep spine bend that backing can cross through the outer surface. It is cosmetic
+and only visible from directly behind.
