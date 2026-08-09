@@ -8,10 +8,17 @@ Reference art by **@yeagaraegar**.
 
 ## Install
 
-1. Download all **three** files from [Releases](../../releases) — they are one mod and must stay together:
-   - `MagikDreadblade_9999999_P.pak`
-   - `MagikDreadblade_9999999_P.ucas`
-   - `MagikDreadblade_9999999_P.utoc`
+There are **two versions**. They differ only in how she holds the sword, and both
+replace the same skin — so install **one or the other, never both**.
+
+| version | files | sword |
+|---|---|---|
+| **Default** | `MagikDreadblade_9999999_P.*` | as she holds it in the art |
+| **Hilt grip** | `MagikDreadblade_HiltGrip_9999999_P.*` | rotated so she grips the hilt |
+
+1. Pick one version and download all **three** of its files from
+   [Releases](../../releases) — `.pak`, `.ucas` and `.utoc` are one mod and must
+   stay together.
 2. Drop them into:
    ```
    ...\steamapps\common\MarvelRivals\MarvelGame\Marvel\Content\Paks\~mods\
@@ -20,6 +27,8 @@ Reference art by **@yeagaraegar**.
 3. Launch the game and pick Magik's **Punkchild** skin.
 
 **Uninstall:** delete the three files.
+
+**Switching versions:** delete the three files of the one you have, then drop in the other three.
 
 ---
 
